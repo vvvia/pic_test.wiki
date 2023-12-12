@@ -1,0 +1,12 @@
+Welcome to the pic_test wiki!
+![9](https://github.com/vvvia/pic_test/assets/34179757/7235ad35-482b-4f41-a8a2-2f385157b78e)
+![8](https://github.com/vvvia/pic_test/assets/34179757/1b8aeec2-73bf-478f-a7a9-b416c2a5694f)
+![7](https://github.com/vvvia/pic_test/assets/34179757/f2390389-622c-423d-b58e-aed42ce04cff)
+![6](https://github.com/vvvia/pic_test/assets/34179757/3285ad0f-b7cb-433f-b0f1-6d1803e9a8dc)
+![5](https://github.com/vvvia/pic_test/assets/34179757/f11e7e1b-4508-468e-849d-2851f720acbc)
+![4](https://github.com/vvvia/pic_test/assets/34179757/0aaa7603-1e9b-42f8-adbf-4ddd66261fa5)
+![3](https://github.com/vvvia/pic_test/assets/34179757/74be1dcc-442b-4bd1-b725-118b216daee9)
+![2](https://github.com/vvvia/pic_test/assets/34179757/36de1874-f402-4016-8b64-d61ec3cfb154)
+![1](https://github.com/vvvia/pic_test/assets/34179757/779e4a7b-feae-40a3-ba1a-85d244edee7c)
+![3071701916240_ pic](https://github.com/vvvia/pic_test/assets/34179757/7268105e-a7e8-42dc-a292-51cbf2d5af01)
+![3081701916266_ pic](https://github.com/vvvia/pic_test/assets/34179757/79a680b7-18b2-45e8-9e04-08cd39594e83)
